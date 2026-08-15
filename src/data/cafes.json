@@ -1,0 +1,17 @@
+[
+  { "id": "london", "region": "Europe", "country": "United Kingdom", "city": "London", "lat": 51.5079, "lng": -0.1339, "visited": false },
+  { "id": "paris", "region": "Europe", "country": "France", "city": "Paris", "lat": 48.8698, "lng": 2.3076, "visited": false },
+  { "id": "rome", "region": "Europe", "country": "Italy", "city": "Rome", "lat": 41.9027, "lng": 12.4839, "visited": false },
+  { "id": "barcelona", "region": "Europe", "country": "Spain", "city": "Barcelona", "lat": 41.3879, "lng": 2.1699, "visited": false },
+  { "id": "amsterdam", "region": "Europe", "country": "Netherlands", "city": "Amsterdam", "lat": 52.3676, "lng": 4.8968, "visited": false },
+  { "id": "new-york", "region": "North America", "country": "United States", "city": "New York", "lat": 40.7614, "lng": -73.9819, "visited": false },
+  { "id": "las-vegas", "region": "North America", "country": "United States", "city": "Las Vegas", "lat": 36.1147, "lng": -115.1728, "visited": false },
+  { "id": "orlando", "region": "North America", "country": "United States", "city": "Orlando", "lat": 28.4682, "lng": -81.4676, "visited": false },
+  { "id": "toronto", "region": "North America", "country": "Canada", "city": "Toronto", "lat": 43.6467, "lng": -79.3805, "visited": false },
+  { "id": "cancun", "region": "North America", "country": "Mexico", "city": "Cancun", "lat": 21.1367, "lng": -86.7454, "visited": false },
+  { "id": "tokyo", "region": "Asia", "country": "Japan", "city": "Tokyo", "lat": 35.6586, "lng": 139.7016, "visited": false },
+  { "id": "bangkok", "region": "Asia", "country": "Thailand", "city": "Bangkok", "lat": 13.7466, "lng": 100.5393, "visited": false },
+  { "id": "dubai", "region": "Middle East", "country": "United Arab Emirates", "city": "Dubai", "lat": 25.2048, "lng": 55.2708, "visited": false },
+  { "id": "sydney", "region": "Oceania", "country": "Australia", "city": "Sydney", "lat": -33.8688, "lng": 151.2093, "visited": false },
+  { "id": "sao-paulo", "region": "South America", "country": "Brazil", "city": "Sao Paulo", "lat": -23.5613, "lng": -46.6558, "visited": false }
+]
